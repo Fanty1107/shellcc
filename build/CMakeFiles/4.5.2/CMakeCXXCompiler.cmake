@@ -99,5 +99,5 @@ set(CMAKE_CXX_IMPLICIT_LINK_FRAMEWORK_DIRECTORIES "")
 set(CMAKE_CXX_COMPILER_CLANG_RESOURCE_DIR "/usr/lib/clang/23")
 set(CMAKE_CXX_STANDARD_LIBRARY_INCLUDE_DIRECTORY "/usr/bin/../lib64/gcc/x86_64-pc-linux-gnu/16/../../../../include/c++/16")
 
-set(CMAKE_CXX_COMPILER_IMPORT_STD_ERROR_MESSAGE  "")
-set(CMAKE_CXX_STDLIB_MODULES_JSON "/usr/lib64/libstdc++.modules.json")
+set(CMAKE_CXX_COMPILER_IMPORT_STD_ERROR_MESSAGE  "Unsupported generator: Unix Makefiles")
+set(CMAKE_CXX_STDLIB_MODULES_JSON "")
