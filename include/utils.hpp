@@ -5,5 +5,5 @@
 
 namespace Utils {
 	std::optional<std::string> read_line();
-	std::vector<std::string> tokenizer(std::string&);
+	std::vector<std::string> tokenizer(std::string);
 }

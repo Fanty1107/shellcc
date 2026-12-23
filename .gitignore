@@ -2,3 +2,4 @@ build
 build_meson
 .zig-cache/
 zig-out/
+*.json

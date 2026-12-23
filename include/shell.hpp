@@ -14,12 +14,15 @@ public:
 	~Shell();
 
 	bool exec_command();
-	void set_args(std::vector<char*>& c_args);
-	void set_cwd();
+	void set_args(std::vector<std::string> arguments);
 	void print_cwd();
+	void print_err();
+	void clear_state(); //TODO: clear all the screen like CTRL + L
 	std::vector<char*> convert_args(std::vector<std::string>& store);
 
 private:
+	void set_cwd();
 	std::vector<char*> args;// nullptr in final
+	std::vector<std::string> args_str;
 	std::filesystem::path cur_dir;
 };
