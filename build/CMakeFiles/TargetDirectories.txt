@@ -1,0 +1,3 @@
+/home/fanty/Programming/Learning/Cpp/init_proc/build/CMakeFiles/shell.dir
+/home/fanty/Programming/Learning/Cpp/init_proc/build/CMakeFiles/edit_cache.dir
+/home/fanty/Programming/Learning/Cpp/init_proc/build/CMakeFiles/rebuild_cache.dir

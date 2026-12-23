@@ -1,0 +1,11 @@
+# ninja log v7
+0	6	1798054735249180361	/home/fanty/Programming/Learning/Cpp/init_proc/build/CMakeFiles/cmake.verify_globs	1da8e68ffce626fa
+6	215	1798054735255149743	CMakeFiles/shell.dir/src/utils.cpp.o	7cd7a61f088dea70
+6	306	1798054735253931625	CMakeFiles/shell.dir/src/main.cpp.o	d71f7e84ca544d13
+6	336	1798054735254869516	CMakeFiles/shell.dir/src/shell.cpp.o	80f937abb0840cad
+336	369	1798054735583933081	shell	1a382253fc815aec
+1	7	1798054948491899771	/home/fanty/Programming/Learning/Cpp/init_proc/build/CMakeFiles/cmake.verify_globs	1da8e68ffce626fa
+8	178	1798054948499398820	CMakeFiles/shell.dir/src/utils.cpp.o	158790b787df8a97
+7	271	1798054948497899799	CMakeFiles/shell.dir/src/main.cpp.o	6f32cf616d1544b1
+8	274	1798054948499180800	CMakeFiles/shell.dir/src/shell.cpp.o	93fef00e2529105
+274	314	1798054948765901045	shell	54f1c3a51e91a15e

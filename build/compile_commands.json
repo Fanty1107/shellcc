@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/home/fanty/Programming/Learning/Cpp/init_proc/build",
+  "command": "/usr/bin/clang++ -I/home/fanty/Programming/Learning/Cpp/init_proc/include -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles/shell.dir/src/main.cpp.o -c /home/fanty/Programming/Learning/Cpp/init_proc/src/main.cpp",
+  "file": "/home/fanty/Programming/Learning/Cpp/init_proc/src/main.cpp",
+  "output": "/home/fanty/Programming/Learning/Cpp/init_proc/build/CMakeFiles/shell.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/fanty/Programming/Learning/Cpp/init_proc/build",
+  "command": "/usr/bin/clang++ -I/home/fanty/Programming/Learning/Cpp/init_proc/include -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles/shell.dir/src/shell.cpp.o -c /home/fanty/Programming/Learning/Cpp/init_proc/src/shell.cpp",
+  "file": "/home/fanty/Programming/Learning/Cpp/init_proc/src/shell.cpp",
+  "output": "/home/fanty/Programming/Learning/Cpp/init_proc/build/CMakeFiles/shell.dir/src/shell.cpp.o"
+},
+{
+  "directory": "/home/fanty/Programming/Learning/Cpp/init_proc/build",
+  "command": "/usr/bin/clang++ -I/home/fanty/Programming/Learning/Cpp/init_proc/include -std=gnu++17 -Wall -Wextra -Wpedantic -o CMakeFiles/shell.dir/src/utils.cpp.o -c /home/fanty/Programming/Learning/Cpp/init_proc/src/utils.cpp",
+  "file": "/home/fanty/Programming/Learning/Cpp/init_proc/src/utils.cpp",
+  "output": "/home/fanty/Programming/Learning/Cpp/init_proc/build/CMakeFiles/shell.dir/src/utils.cpp.o"
+}
+]
