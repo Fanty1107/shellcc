@@ -1,3 +1,4 @@
+#include <cstring>
 #include <sys/wait.h>
 #include <unistd.h>
 
@@ -16,9 +17,9 @@ bool Shell::exec_command(){
 	pid_t pid = fork();
 	if (pid == 0) {
 		execvp(args.at(0), args.data());	
-		std::cerr << std::endl;
 		perror("execvp");
-		return false;
+		_exit(127);
+   	    return false;
 	}
 	if (pid > 0) {
 		waitpid(pid, nullptr, 0);
@@ -52,6 +53,7 @@ void Shell::set_cwd(){
 	}
 }
 void Shell::print_cwd(){
+	//TODO: make the cwd start in home relative if not in home anymore print absolute
 	std::cout << cur_dir.string() << std::endl;
 	std::cout << "❯" << std::flush;
 }
@@ -62,4 +64,15 @@ void Shell::print_err(){
 		std::cerr << item;
 	}
 	std::cerr << std::endl;
+}
+
+void Shell::check_cd(){
+	for (size_t i = 0; i < args.size(); ++i) {
+		if (args[i] == nullptr) {
+			break;
+		}
+		if (std::strcmp(args[0], "cd") == 0) {
+			std::cout << "CD FOI DIGITADO" << std::endl;
+		}
+	}
 }

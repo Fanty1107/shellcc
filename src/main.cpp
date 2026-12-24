@@ -9,14 +9,10 @@
 int main(void){
 	Shell sh{};
 	std::vector<std::string> args{};
-	sh.print_cwd();
-	while (std::optional<std::string> line = Utils::read_line()) {
-		if (!line.has_value()) {
-			continue;
-		}
-		sh.print_cwd();
+	while (std::optional<std::string> line = Utils::read_line([&sh]() { sh.print_cwd(); })){
 		args = Utils::tokenizer(line.value());
 		sh.set_args(args);
+		sh.check_cd();
 		if (!sh.exec_command()) {
 			sh.print_err();
 			return 1;

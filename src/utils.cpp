@@ -4,7 +4,10 @@
 
 
 namespace Utils {
-	std::optional<std::string> read_line(){
+	std::optional<std::string> read_line(const std::function<void()>& print_cwd){
+		if (print_cwd) {
+			print_cwd();
+		}
 		std::string line{};
 		if (!std::getline(std::cin, line)) {
         	if (std::cin.eof()) {

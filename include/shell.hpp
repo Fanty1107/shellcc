@@ -18,6 +18,7 @@ public:
 	void print_cwd();
 	void print_err();
 	void clear_state(); //TODO: clear all the screen like CTRL + L
+	void check_cd();
 	std::vector<char*> convert_args(std::vector<std::string>& store);
 
 private:
