@@ -13,6 +13,7 @@ Shell::Shell(){
 }
 Shell::Shell(std::vector<std::string>){}
 Shell::~Shell(){
+	std::cout << "\n[EXIT]" << std::endl;
 }
 
 fs::path Shell::format_prompt_path(){
@@ -134,4 +135,22 @@ std::filesystem::path Shell::get_home_path(){
     }
     return {};
 
+}
+bool Shell::check_builtin(){
+	if (check_cd()) {
+		return true;
+	}
+	if (check_clear_state()) {
+		std::cout << "\033[2J\033[H";
+		return true;
+	}
+	return false;
+}
+void Shell::cool_cmd(){
+	// TODO: make my fastfetch
+	// OS /etc/os-release 
+	// User can get from home path
+	// CPU read /proc/cpuinfo and get model name
+	// GPU read /proc/driver/nvidia/gpus/0000:07:00.0/information get Model
+	// RAM read /proc/meminfo get MemTotal, MemFree, MemAvaiable
 }

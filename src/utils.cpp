@@ -11,7 +11,7 @@ namespace Utils {
 		std::string line{};
 		if (!std::getline(std::cin, line)) {
         	if (std::cin.eof()) {
-            	std::cout << "[EXIT]" << '\n';
+           // 	std::cout << "[EXIT]" << '\n';
         	} else {
             	std::cout << "[ERROR]: GetLine failed" << '\n';
         	}
@@ -39,5 +39,8 @@ namespace Utils {
     	}
 
     	return args_vec;
+	}
+	std::string read_sys_file(const std::filesystem::path&){
+
 	}
 }

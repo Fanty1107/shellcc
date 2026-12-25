@@ -18,9 +18,8 @@ public:
 	void set_args(std::vector<std::string> arguments);
 	void print_cwd();
 	void print_err();
-	bool check_clear_state(); 
-	bool check_cd();
-	void cool_cmd(); // TODO: make a bultin cool cmd for something
+	bool check_builtin();
+	void cool_cmd(); 
 	std::vector<char*> convert_args(std::vector<std::string>& store);
 	fs::path get_home_path();
 
@@ -29,6 +28,8 @@ private:
 	fs::path cur_dir;
 	fs::path home_path;
 
+	bool check_clear_state(); 
+	bool check_cd();
 	std::vector<char*> args;// nullptr in final
 	std::vector<std::string> args_str;
 	fs::path format_prompt_path();
