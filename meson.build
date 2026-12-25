@@ -5,6 +5,7 @@ sources = files(
   'src/main.cpp',
   'src/shell.cpp',
   'src/utils.cpp',
+  'src/sys.cpp',
   )
 
 executable('shell',

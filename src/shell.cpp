@@ -7,6 +7,7 @@
 
 #include "shell.hpp"
 
+#include "sys.hpp"
 
 Shell::Shell(){
 	set_cwd();
@@ -147,6 +148,8 @@ bool Shell::check_builtin(){
 	return false;
 }
 void Shell::cool_cmd(){
+	std::string content = Sys::read_file("/proc/cpuinfo");
+	std::cout << content << std::endl;
 	// TODO: make my fastfetch
 	// OS /etc/os-release 
 	// User can get from home path

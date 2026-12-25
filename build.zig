@@ -18,6 +18,7 @@ pub fn build(b: *std.Build) void {
             "main.cpp",
             "shell.cpp",
             "utils.cpp",
+            "sys.cpp",
         },
         .flags = &.{
             "-std=c++17",

@@ -1,3 +1,5 @@
+
+#include <fstream>
 #include <iostream>
 
 #include "utils.hpp"
@@ -39,8 +41,5 @@ namespace Utils {
     	}
 
     	return args_vec;
-	}
-	std::string read_sys_file(const std::filesystem::path&){
-
 	}
 }
