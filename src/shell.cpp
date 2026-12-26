@@ -137,6 +137,15 @@ std::filesystem::path Shell::get_home_path(){
     return {};
 
 }
+std::string Shell::get_user(){
+	std::string user{};
+	std::string home = get_home_path().string();
+	size_t idx = 6;//  /home/ skiped
+	for(;idx < home.size(); ++idx){
+		user.push_back(home[idx]);	
+	}
+	return user;
+}
 bool Shell::check_builtin(){
 	if (check_cd()) {
 		return true;
@@ -148,12 +157,16 @@ bool Shell::check_builtin(){
 	return false;
 }
 void Shell::cool_cmd(){
-	std::string content = Sys::read_file("/proc/cpuinfo");
-	std::cout << content << std::endl;
+	const std::string os_content = Sys::read_file(Sys::os_info);
+	const std::string cpu_content = Sys::read_file(Sys::cpu_path);
+	const std::string gpu_content = Sys::read_file(Sys::gpu_path);
+	const std::string ram_content = Sys::read_file(Sys::ram_path);
+
+	std::cout << '\n' << Sys::get_cpu_name(cpu_content) << std::endl;
+	std::cout << Sys::get_os_name(os_content) << std::endl;
+	std::cout << get_user() << std::endl;
+	std::cout << Sys::get_gpu_name(gpu_content) << std::endl;
+
 	// TODO: make my fastfetch
-	// OS /etc/os-release 
-	// User can get from home path
-	// CPU read /proc/cpuinfo and get model name
-	// GPU read /proc/driver/nvidia/gpus/0000:07:00.0/information get Model
 	// RAM read /proc/meminfo get MemTotal, MemFree, MemAvaiable
 }

@@ -21,7 +21,6 @@ public:
 	bool check_builtin();
 	void cool_cmd(); 
 	std::vector<char*> convert_args(std::vector<std::string>& store);
-	fs::path get_home_path();
 
 private:
 	void set_cwd();
@@ -30,6 +29,8 @@ private:
 
 	bool check_clear_state(); 
 	bool check_cd();
+	fs::path get_home_path();
+	std::string get_user();
 	std::vector<char*> args;// nullptr in final
 	std::vector<std::string> args_str;
 	fs::path format_prompt_path();
