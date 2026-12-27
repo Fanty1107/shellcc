@@ -80,4 +80,7 @@ namespace Utils {
 		}
 		return r_str;
 	}
+	ulong kb_to_GiB(ulong kb){
+		return (kb * 1000.0) / (1024.0 * 1024.0 * 1024.0);	
+	}
 }

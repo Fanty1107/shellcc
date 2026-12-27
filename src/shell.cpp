@@ -8,6 +8,7 @@
 #include "shell.hpp"
 
 #include "sys.hpp"
+#include "utils.hpp"
 
 Shell::Shell(){
 	set_cwd();
@@ -166,7 +167,8 @@ void Shell::cool_cmd(){
 	std::cout << Sys::get_os_name(os_content) << std::endl;
 	std::cout << get_user() << std::endl;
 	std::cout << Sys::get_gpu_name(gpu_content) << std::endl;
-
-	// TODO: make my fastfetch
-	// RAM read /proc/meminfo get MemTotal, MemFree, MemAvaiable
+	Sys::Ram m_ram = Sys::get_ram(ram_content);
+	std::cout << "Ram -> " << 
+		Utils::kb_to_GiB(m_ram.total - m_ram.available) <<  " GiB " <<
+		" / " << Utils::kb_to_GiB(m_ram.total) << " GiB" << std::endl;
 }
