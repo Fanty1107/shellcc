@@ -17,7 +17,6 @@ public:
 	bool exec_command();
 	void set_args(std::vector<std::string> arguments);
 	void print_cwd();
-	void print_err();
 	bool check_builtin();
 	void cool_cmd(); 
 	std::vector<char*> convert_args(std::vector<std::string>& store);
@@ -29,6 +28,7 @@ private:
 
 	bool check_clear_state(); 
 	bool check_cd();
+	bool check_cool();
 	fs::path get_home_path();
 	std::string get_user();
 	std::vector<char*> args;// nullptr in final

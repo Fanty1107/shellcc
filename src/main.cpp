@@ -16,10 +16,8 @@ int main(void){
 			continue;
 		}
 		if (!sh.exec_command()) {
-			sh.print_err();
 			return 1;
 		}
 	} 
-	sh.cool_cmd();
 	return 0;
 }
