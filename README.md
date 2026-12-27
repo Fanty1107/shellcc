@@ -15,7 +15,7 @@
 
 - Is recomended build with cmake.
 
-```
+
 ```bash
     
     git clone https://github.com/Fanty1107/shellcc.git
